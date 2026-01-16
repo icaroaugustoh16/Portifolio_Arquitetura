@@ -1,0 +1,146 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Residência Alto de Pinheiros - Rodrigo Pellenz</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/css/glightbox.min.css">
+  <!-- Fonts - Mesmas do index.html para consistência -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="loaded">
+  <div class="grain-overlay"></div>
+  <header class="header scrolled" id="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span class="logo-text">Rodrigo</span><span class="logo-accent">Pellenz</span></a>
+      <nav class="nav" id="nav">
+        <a href="index.html#home" class="nav-link">Inicio</a>
+        <a href="index.html#sobre" class="nav-link">Sobre</a>
+        <a href="index.html#portfolio" class="nav-link active">Portfolio</a>
+        <a href="index.html#contato" class="nav-link">Contato</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema">
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/></svg>
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <section class="project-hero-banner" style="background-image: url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1920&q=80');">
+    <div class="container">
+      <span class="section-label">Projeto Residencial</span>
+      <h1>Residência Alto de Pinheiros</h1>
+      <p>Um projeto contemporâneo de 480m² em harmonia com a natureza.</p>
+      <div class="project-meta-inline">
+        <span><strong>Área:</strong> 480m²</span>
+        <span><strong>Ano:</strong> 2023</span>
+        <span><strong>Local:</strong> São Paulo, SP</span>
+      </div>
+    </div>
+  </section>
+  <section class="project-stats-bar">
+    <div class="container">
+      <div class="project-stats-grid">
+        <div class="project-stat-item">
+          <span class="project-stat-number">480</span>
+          <span class="project-stat-label">Área (m²)</span>
+        </div>
+        <div class="project-stat-item">
+          <span class="project-stat-number">4</span>
+          <span class="project-stat-label">Suítes</span>
+        </div>
+        <div class="project-stat-item">
+          <span class="project-stat-number">3</span>
+          <span class="project-stat-label">Vagas</span>
+        </div>
+        <div class="project-stat-item">
+          <span class="project-stat-number">2</span>
+          <span class="project-stat-label">Pavimentos</span>
+        </div>
+        <div class="project-stat-item">
+          <span class="project-stat-number">12</span>
+          <span class="project-stat-label">Meses</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="project-content-grid">
+        <div class="reveal">
+          <h2>Sobre o Projeto</h2>
+          <p>A Residência Alto de Pinheiros nasceu do desejo de criar um espaço que dialogasse harmoniosamente com o entorno verde do bairro. O projeto buscou estabelecer uma conexão fluida entre os ambientes internos e externos.</p>
+          <p>A volumetria da casa foi concebida para criar diferentes sensações de amplitude e acolhimento, com pés-direitos duplos nas áreas sociais que contrastam com os espaços mais íntimos dos quartos.</p>
+        </div>
+        <div class="project-features reveal">
+          <h3>Diferenciais</h3>
+          <ul class="project-features-list">
+            <li>Integração total entre living, jantar e área gourmet</li>
+            <li>Piscina com borda infinita e deck em madeira</li>
+            <li>Sistema de automação residencial</li>
+            <li>Home office com entrada independente</li>
+            <li>Sistema de energia solar fotovoltaica</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section section--dark">
+    <div class="container">
+      <div class="section-header section-header--center reveal">
+        <span class="section-label">Galeria</span>
+        <h2>Explore o Projeto</h2>
+      </div>
+      <div class="gallery-swiper swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide"><a href="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1920&q=80" class="glightbox" data-gallery="project"><img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80" alt="Fachada"></a></div>
+          <div class="swiper-slide"><a href="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1920&q=80" class="glightbox" data-gallery="project"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80" alt="Living"></a></div>
+          <div class="swiper-slide"><a href="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?w=1920&q=80" class="glightbox" data-gallery="project"><img src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?w=800&q=80" alt="Cozinha"></a></div>
+          <div class="swiper-slide"><a href="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1920&q=80" class="glightbox" data-gallery="project"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80" alt="Suíte"></a></div>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </div>
+  </section>
+  <section class="project-cta-section">
+    <div class="container">
+      <h2 class="reveal">Interessado neste projeto?</h2>
+      <p class="reveal">Entre em contato para discutir como podemos transformar seu espaço.</p>
+      <a href="index.html#contato" class="btn btn-primary reveal"><span>Fale Conosco</span></a>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>2024 Rodrigo Pellenz Arquitetura. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      new Swiper('.gallery-swiper', {
+        slidesPerView: 1,
+        spaceBetween: 30,
+        loop: true,
+        pagination: { el: '.swiper-pagination', clickable: true },
+        breakpoints: { 768: { slidesPerView: 2 }, 1024: { slidesPerView: 3 } }
+      });
+      if (typeof GLightbox !== 'undefined') {
+        GLightbox({ selector: '.glightbox', touchNavigation: true, loop: true });
+      }
+    });
+  </script>
+</body>
+</html>
